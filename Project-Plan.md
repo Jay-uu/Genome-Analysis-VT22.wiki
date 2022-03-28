@@ -29,4 +29,16 @@ Time span: 29/3-17/5
 - [ ] 13/5 Compulsory lab checkpoint - be done with analyses
 - [ ] 13/5-17/5 Work on oral presentation and possibly conduct one or two extra analyses if time?
 
+## Time-sinks
+The metagenomic assembly has a very long run time, and will take a full day. I should try to do this step as soon as possible.
+The functional annotation, phylogenetic placement and RNA mapping also have long run times. In other words I should do them soon after the previous step has been done. The unknown factor of how long it will take me to figure out commands for the different software makes it difficult to plan ahead, but I will try to go to as many labs as possible so that I can receive help and not be stuck for too long on things. For example, if I have prepared a job for the metagenomic assembly I can make sure to run it before the next lab.
+
 ## Data Organization
+Genome-Analysis-Project
+ - Data
+   - Raw Data
+   - Meta data
+   - Trimmed data
+ - Code
+ - Analyses
+   - Different directories for different steps
