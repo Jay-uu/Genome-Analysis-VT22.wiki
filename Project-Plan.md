@@ -52,6 +52,7 @@ Genome-Analysis-Project
  - Code
  - Analyses
    - Different directories for different steps
+      - Date when task/analysis was done
 
 
 ## Checklist because it's fun to check boxes:
