@@ -5,25 +5,24 @@ Learn how to analyse genomic data, structure a project, use GitHub/Uppmax/all th
 Practice skills in presenting a project and documenting the process.
 
 ## Methods and Software
-- [ ] Trim sequence reads using Trimmomatic
-- [ ] Quality check reads using FastQC
-- [ ] Metagenomic assembly using Megahit for DNA and Trinity for RNA
-- [ ] Evaluate assembly using QUAST or CheckM
-- [ ] Binning using Metabat
-- [ ] Quality check bins using checkM
-- [ ] Annotate bins
-      - Prokka for structural
-      - EggNOGmappet for functional
-- [ ] Map RNA to contigs using BWA and/or SAMtools
-- [ ] Phylogenetic placement using PhyloPhlan
-- [ ] Cut out open reading frames?? (ask TA about this step)
-- [ ] Find genes of interest (Read count and expression analysis) using HTSeq and DESeq2
 
 | Task | Software | Running time |
 | ----------- | -----------| ----------- |
-- [ ] | Trim Seqs | Trimmomatic | 30-140 min |
-- [ ] | Quality check | FastQC | 15 min |
-- [ ] | | | |
+| Trim Sequence reads | Trimmomatic | 30-140 min |
+| Quality check reads| FastQC | 15 min |
+| Metagenomic assembly (DNA) | Megahit | 6 h |
+| Transcriptomic assembly (RNA) | Trinity | 5.5 h |
+| Evaluate assemblies | QUAST or checkM | 45-2 h |
+| Binning | Metabat | 30 min |
+| Quality check of bins | checkM | 2 h |
+| Annotate bins | Prokka and EggNOGmapper | 1 + 11 h |
+| Map RNA to contigs | BWA/SAMtools | 4-6 h |
+| Phylogenetic Placement | Phylophlan | 6 h |
+| Cut out open reading frames ??* | - | - |
+| Read count ??* | HTSeq | N/A |
+| Expression analysis | Deseq2 | N/A |
+ 
+*?? Denotes steps I'm not sure about whether to do or not
 
 ## Checkpoints
 Time span: 29/3-17/5
@@ -50,3 +49,19 @@ Genome-Analysis-Project
  - Code
  - Analyses
    - Different directories for different steps
+
+
+## Checklist because it's fun to check boxes:
+- [ ] Trim sequence reads using Trimmomatic
+- [ ] Quality check reads using FastQC
+- [ ] Metagenomic assembly using Megahit for DNA and Trinity for RNA
+- [ ] Evaluate assembly using QUAST or CheckM
+- [ ] Binning using Metabat
+- [ ] Quality check bins using checkM
+- [ ] Annotate bins
+      - Prokka for structural
+      - EggNOGmappet for functional
+- [ ] Map RNA to contigs using BWA and/or SAMtools
+- [ ] Phylogenetic placement using PhyloPhlan
+- [ ] Cut out open reading frames
+- [ ] Find genes of interest (Read count and expression analysis) using HTSeq and DESeq2
