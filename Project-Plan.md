@@ -1,6 +1,6 @@
 ## Goals
 Discover genes of metabolic interest in hypoxic zones and compare the expression with data from oxic zones.
-# Meta-goals
+### Meta-goals
 Learn how to analyse genomic data, structure a project, use GitHub/Uppmax/all the software.
 Practice skills in presenting a project and documenting the process.
 
