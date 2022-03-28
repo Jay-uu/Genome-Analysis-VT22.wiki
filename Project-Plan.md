@@ -21,8 +21,9 @@ Practice skills in presenting a project and documenting the process.
 
 | Task | Software | Running time |
 | ----------- | -----------| ----------- |
-| Trim Seqs | Trimmomatic | 30-140 min |
-| Quality check | FastQC | 15 min |
+- [ ] | Trim Seqs | Trimmomatic | 30-140 min |
+- [ ] | Quality check | FastQC | 15 min |
+- [ ] | | | |
 
 ## Checkpoints
 Time span: 29/3-17/5
