@@ -1,5 +1,3 @@
-# Project Plan
-
 ## Goals
 
 ## Methods and Software
@@ -18,3 +16,13 @@
 - [ ] Find genes of interest (Read count and expression analysis) using HTSeq and DESeq2
 
 ## Checkpoints
+Time span: 29/3-17/5
+19/4 Metagenomic Assembly
+21/4 Binning
+27/4 Bin quality assesment + annotation
+28/4 RNA mapping
+11/5 Phylogenetic placement
+13/5 Compulsory lab checkpoint - be done with analyses
+13/5-17/5 Work on oral presentation and possibly conduct one or two extra analyses if time?
+
+## Data Organization
