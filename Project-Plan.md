@@ -58,16 +58,14 @@ Genome-Analysis-Project
 ## Checklist because it's fun to check boxes:
 - [ ] Link Uppmax to github repository
 - [ ] Download and organize metadata
-- [ ] Trim sequence reads using Trimmomatic
-- [ ] Quality check reads using FastQC
-- [ ] Metagenomic assembly using Megahit for DNA and Trinity for RNA
-- [ ] Evaluate assembly using QUAST or CheckM
-- [ ] Binning using Metabat
-- [ ] Quality check bins using checkM
+- [ ] Trim sequence reads
+- [ ] Quality check reads
+- [ ] Metagenomic assembly using
+- [ ] Evaluate assembly
+- [ ] Binning
+- [ ] Quality
 - [ ] Annotate bins
-      - Prokka for structural
-      - EggNOGmappet for functional
-- [ ] Map RNA to contigs using BWA and/or SAMtools
-- [ ] Phylogenetic placement using PhyloPhlan
+- [ ] Map RNA to contigs
+- [ ] Phylogenetic placement
 - [ ] Cut out open reading frames
-- [ ] Find genes of interest (Read count and expression analysis) using HTSeq and DESeq2
+- [ ] Find genes of interest (Read count and expression analysis)
