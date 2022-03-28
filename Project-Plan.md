@@ -55,6 +55,8 @@ Genome-Analysis-Project
 
 
 ## Checklist because it's fun to check boxes:
+- [ ] Link Uppmax to github repository
+- [ ] Download and organize metadata
 - [ ] Trim sequence reads using Trimmomatic
 - [ ] Quality check reads using FastQC
 - [ ] Metagenomic assembly using Megahit for DNA and Trinity for RNA
