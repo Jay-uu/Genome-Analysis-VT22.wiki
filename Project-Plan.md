@@ -1,9 +1,11 @@
 ## Goals
-Discover genes of metabolic interest in hypoxic zones and compare the expression with data from oxic zones.
+- Discover genes of metabolic interest in hypoxic zones
+- Compare the expression data between a hypoxic and an oxic zone
+- Identify bacterial lineages in the hypoxic zone
 
 **Meta-goals**
-Learn how to analyse genomic data, structure a project, use GitHub/Uppmax/all the software.
-Practice skills in presenting a project and documenting the process.
+- Learn how to analyse genomic data, structure a project, use GitHub/Uppmax/all the software.
+- Practice skills in presenting a project and documenting the process.
 
 ## Methods and Software
 
