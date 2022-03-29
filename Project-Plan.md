@@ -1,7 +1,6 @@
 ## Goals
-- Discover genes of metabolic interest in hypoxic zones
-- Compare the expression data between a hypoxic and an oxic zone
-- Identify bacterial lineages in the hypoxic zone
+- Discover genes of metabolic interest in hypoxic and oxic zones by analysing expression levels
+- Identify bacterial lineages in hypoxic and oxic zones
 
 **Meta-goals**
 - Learn how to analyse genomic data, structure a project, use GitHub/Uppmax/all the software.
@@ -14,16 +13,14 @@
 | Trim Sequence reads | Trimmomatic | 30-140 min |
 | Quality check reads| FastQC | 15 min |
 | Metagenomic assembly (DNA) | Megahit | 6 h |
-| Transcriptomic assembly (RNA) | Trinity | 5.5 h |
 | Evaluate assemblies | QUAST or checkM | 45-2 h |
 | Binning | Metabat | 30 min |
 | Quality check of bins | checkM | 2 h |
 | Annotate bins | Prokka and EggNOGmapper | 1 + 11 h |
 | Map RNA to contigs | BWA/SAMtools | 4-6 h |
 | Phylogenetic Placement | Phylophlan | 6 h |
-| Cut out open reading frames ??* | - | - |
-| Read count ??* | HTSeq | N/A |
-| Expression analysis | Deseq2 | N/A |
+| Cut out open reading frames | HTSeq | N/A |
+| Read count | HTSeq | N/A |
  
 *?? Denotes steps I'm not sure about whether to do or not
 
@@ -38,6 +35,7 @@ Time span: 29/3-17/5
 - [ ] 11/5 Phylogenetic placement
 - [ ] 13/5 Compulsory lab checkpoint - be done with analyses
 - [ ] 13/5-17/5 Work on oral presentation and possibly conduct one or two extra analyses if time?
+- [ ] 18/5 Final deadline for project - All documentation, code and conclusions/discussion needs to be uploaded to Github
 
 ## Time-sinks
 The metagenomic assembly has a very long run time, and will take a full day. I should try to do this step as soon as possible.
@@ -51,16 +49,22 @@ Genome-Analysis-Project
    - Trimmed data
  - Code
  - Analyses
-   - Different directories for different steps
-      - Date when task/analysis was done
-
+   - 01_preprocessing
+   - 02_genome_assembly
+   - 03_binning
+   - 04_structural_annotation
+   - 05_functional_annotation
+   - 06_RNA_mapping
+   - 07_phylogenetic_analysis
+   - 08_ORFs
+   - 09_read_count
 
 ## Checklist because it's fun to check boxes:
 - [ ] Link Uppmax to github repository
 - [ ] Download and organize metadata
 - [ ] Trim sequence reads
 - [ ] Quality check reads
-- [ ] Metagenomic assembly using
+- [ ] Metagenomic assembly
 - [ ] Evaluate assembly
 - [ ] Binning
 - [ ] Quality
@@ -68,4 +72,4 @@ Genome-Analysis-Project
 - [ ] Map RNA to contigs
 - [ ] Phylogenetic placement
 - [ ] Cut out open reading frames
-- [ ] Find genes of interest (Read count and expression analysis)
+- [ ] Find genes of interest (Read count)
