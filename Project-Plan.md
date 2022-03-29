@@ -31,7 +31,7 @@ Time span: 29/3-17/5
 - [ ] 27/4 Bin quality assesment + annotation
 - [ ] 28/4 RNA mapping
 - [ ] 11/5 Phylogenetic placement
-- [ ] 13/5 Compulsory lab checkpoint - be done with analyses
+- [ ] 13/5 Compulsory lab checkpoint - Finish remaining analyses
 - [ ] 13/5-17/5 Work on oral presentation and possibly conduct one or two extra analyses if time?
 - [ ] 18/5 Final deadline for project - All documentation, code and conclusions/discussion needs to be uploaded to Github
 
