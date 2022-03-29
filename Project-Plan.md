@@ -41,13 +41,13 @@ The functional annotation, phylogenetic placement and RNA mapping also have long
 The unknown factor of how long it will take me to figure out commands for the different software makes it difficult to plan ahead, but I will try to go to as many labs as possible so that I can receive help and not be stuck for too long on things.
 
 # Data Organization
-Genome-Analysis-Project
- - Data
-   - Raw Data
-   - Meta data
-   - Trimmed data
- - Code
- - Analyses
+Genome-Analysis-VT22
+ - data
+   - raw_data
+   - meta_data
+   - trimmed_data
+ - code
+ - analyses
    - 01_preprocessing
    - 02_genome_assembly
    - 03_binning
