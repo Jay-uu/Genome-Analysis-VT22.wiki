@@ -13,7 +13,7 @@
 | Trim Sequence reads | Trimmomatic | 30-140 min |
 | Quality check reads| FastQC | 15 min |
 | Metagenomic assembly (DNA) | Megahit | 6 h |
-| Evaluate assemblies | QUAST or checkM | 45-2 h |
+| Evaluate assemblies | metaQUAST or checkM | 45-2 h |
 | Binning | Metabat | 30 min |
 | Quality check of bins | checkM | 2 h |
 | Annotate bins | Prokka and EggNOGmapper | 1 + 11 h |
