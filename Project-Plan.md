@@ -21,8 +21,6 @@
 | Phylogenetic Placement | Phylophlan | 6 h |
 | Cut out open reading frames | HTSeq | N/A |
 | Read count | HTSeq | N/A |
- 
-*?? Denotes steps I'm not sure about whether to do or not
 
 ## Checkpoints
 Time span: 29/3-17/5
