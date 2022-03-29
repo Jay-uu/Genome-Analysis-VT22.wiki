@@ -22,9 +22,9 @@
 | Cut out open reading frames | HTSeq | N/A |
 | Read count | HTSeq | N/A |
 
-## Checkpoints
+# Checkpoints
 Time span: 29/3-17/5
-# When to be done with each step:
+## When to be done with each step:
 - [ ] 30/3 Link Uppmax to github repository
 - [ ] 19/4 Trimming, Read quality, Metagenomic Assembly
 - [ ] 21/4 Assembly evaluation, Binning
