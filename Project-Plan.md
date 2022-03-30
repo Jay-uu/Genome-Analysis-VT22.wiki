@@ -25,7 +25,7 @@
 # Checkpoints
 Time span: 29/3-17/5
 ## When to be done with each step:
-- [ ] 30/3 Link Uppmax to github repository
+- [x] 30/3 Link Uppmax to github repository
 - [ ] 19/4 Trimming, Read quality, Metagenomic Assembly
 - [ ] 21/4 Assembly evaluation, Binning
 - [ ] 27/4 Bin quality assesment + annotation
@@ -59,7 +59,7 @@ Genome-Analysis-VT22
    - 09_read_count
 
 # Checklist because it's fun to check boxes:
-- [ ] Link Uppmax to github repository
+- [x] Link Uppmax to github repository
 - [ ] Download and organize metadata
 - [ ] Trim sequence reads
 - [ ] Quality check reads
