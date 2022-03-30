@@ -58,6 +58,8 @@ Genome-Analysis-VT22
    - 08_ORFs
    - 09_read_count
 
+## Script-naming scheme - TBD
+
 # Checklist because it's fun to check boxes:
 - [x] Link Uppmax to github repository
 - [ ] Download and organize metadata
