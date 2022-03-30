@@ -1,4 +1,5 @@
 | Type | Name | Sample site |
+| ----------- | ----------- | ----------- |
 | DNA | SRR4342129_1.paired.trimmed.fastq.gz | D1 |
 | DNA | SRR4342129_2.paired.trimmed.fastq.gz | D1 |
 | DNA | SRR4342133_1.paired.trimmed.fastq.gz | D3 |
