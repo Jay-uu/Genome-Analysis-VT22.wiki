@@ -6,6 +6,9 @@ Started making a wiki page for my project plan and created this journal.
 Finished my project plan. Created an ssh key between Uppmax and github.
 Created directories and practiced using the Github repository.
 
-### 2022-03-29
+### 2022-03-30
 Got sick and couldn't attend the lab.
-Downloaded the metadata for my samples, added a page with the raw data and which sites the samples are from on github.
+Downloaded the metadata for my samples, added a page with the raw data and which sites the samples are from on github based on feedback from the TA.
+
+### 2022-03-31
+Added a preliminary naming convention for my files in the project plan.
