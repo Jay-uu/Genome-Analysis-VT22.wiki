@@ -59,6 +59,26 @@ Genome-Analysis-VT22
    - 09_read_count
 
 ## Script-naming scheme - TBD
+### For data:
+Samplesitetype_number_process_filetype
+Samplesite is D1 or D3
+Type is RNA or DNA
+Number is 1 or 2 for the paired reads
+Process: has it been trimmed or not
+Example: D1DNA_1_trimmed_fastq
+### For code:
+number_step
+Number = when it’s done in relation to the other scripts
+Step = what it does
+Example: 03_binning.sh
+### For analyses:
+step_software_output_data
+This will probably vary the most depending on what is necessary. I might not need to specify the software if only one is used for a specific step.
+Step: which analysis is being done
+Software: with which software
+Output: depends on the analysis, but is it a quality report or alignment for example
+Data: if only run on a specific datafile – make clear which one for example D1DNA_1
+
 
 # Checklist because it's fun to check boxes:
 - [x] Link Uppmax to github repository
