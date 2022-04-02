@@ -12,3 +12,8 @@ Downloaded the metadata for my samples, added a page with the raw data and which
 
 ### 2022-03-31
 Added a preliminary naming convention for my files in the project plan.
+
+### 2022-04-02
+Added symbolic links to the raw and trimmed data provided from the TAs, also checked that the links work.
+Set up a .gitignore file.
+Uploaded the metadata to Uppmax.
