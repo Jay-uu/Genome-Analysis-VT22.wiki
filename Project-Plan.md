@@ -95,7 +95,7 @@ Data: if only run on a specific datafile – make clear which one for example D1
 
 # Checklist because it's fun to check boxes:
 - [x] Link Uppmax to github repository
-- [ ] Download and organize metadata
+- [x] Download and organize metadata
 - [ ] Trim sequence reads
 - [ ] Quality check reads
 - [ ] Metagenomic assembly
