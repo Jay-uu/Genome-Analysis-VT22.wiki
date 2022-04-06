@@ -17,3 +17,6 @@ Added a preliminary naming convention for my files in the project plan.
 Added symbolic links to the raw and trimmed data provided from the TAs, also checked that the links work.
 Set up a .gitignore file.
 Uploaded the metadata to Uppmax.
+
+### 2022-04-06
+Uppmax was down for maintenance today, so I couldn't do any work there. Instead I read the manual for Trimmomatic and started figuring out which commands and parameters to use.
