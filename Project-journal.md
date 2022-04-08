@@ -20,3 +20,6 @@ Uploaded the metadata to Uppmax.
 
 ### 2022-04-06
 Uppmax was down for maintenance today, so I couldn't do any work there. Instead I read the manual for Trimmomatic and started figuring out which commands and parameters to use.
+
+### 2022-04-08
+Ran fastqc on the raw RNA-reads, trimmed the RNA reads, ran fastqc on trimmed DNA and RNA. Started working on an analysis page and how to format it well.
