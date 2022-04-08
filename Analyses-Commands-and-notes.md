@@ -9,7 +9,8 @@ problems during subsequent analyses?
 
 ## Trimmomatic
 - How many reads have been discarded after trimming?
-Before trimming the RNA reads there were 1304686 read pairs. 45928 were dropped.
+Before trimming the D1RNA reads there were 1304686 read pairs. 45928 were dropped.
+For D3RNA there were 1213040 read pairs and 39681 were dropped.
 - How can this affect your future analyses and results?
 - How is the quality of your data after trimming?
 - What do the LEADING, TRAILING and SLIDINGWINDOW options do?
@@ -41,4 +42,7 @@ java -jar /sw/bioinfo/trimmomatic/0.39/snowy/trimmomatic-0.39.jar PE -threads 16
 ## FastQC on trimmed RNA
 ```
 fastqc D1RNA_trimmed_1P.fq.gz  D1RNA_trimmed_1U.fq.gz  D1RNA_trimmed_2P.fq.gz  D1RNA_trimmed_2U.fq.gz -o ~/genome_analysis_project/Genome-Analysis-VT22/analyses/01_preprocessing/fastqc_trim
+```
+```
+fastqc D3RNA_trimmed_1P.fq.gz  D3RNA_trimmed_1U.fq.gz  D3RNA_trimmed_2P.fq.gz  D3RNA_trimmed_2U.fq.gz -o ~/genome_analysis_project/Genome-Analysis-VT22/analyses/01_preprocessing/fastqc_trim
 ```
