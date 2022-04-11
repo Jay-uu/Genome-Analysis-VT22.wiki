@@ -23,3 +23,6 @@ Uppmax was down for maintenance today, so I couldn't do any work there. Instead 
 
 ### 2022-04-08
 Ran fastqc on the raw RNA-reads, trimmed the RNA reads, ran fastqc on trimmed DNA and RNA. Started working on an analysis page and how to format it well.
+
+### 2022-04-11
+I had some issues with pushing to github using ssh, it kept asking for password instead. After lots of trial and error, I basically had to remove the old https connection and follow a tutorial for how to make an ssh connection. It wasnt enough to just have the key. If I remember I can tell the TAs that it would be good to change these instructions in the student manual for next year since password-connection isn't supported anymore.
