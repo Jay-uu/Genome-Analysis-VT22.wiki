@@ -26,3 +26,6 @@ Ran fastqc on the raw RNA-reads, trimmed the RNA reads, ran fastqc on trimmed DN
 
 ### 2022-04-11
 I had some issues with pushing to github using ssh, it kept asking for password instead. After lots of trial and error, I basically had to remove the old https connection and follow a tutorial for how to make an ssh connection. It wasnt enough to just have the key. If I remember I can tell the TAs that it would be good to change these instructions in the student manual for next year since password-connection isn't supported anymore.
+
+### 2022-04-12
+I was checking my FASTQC output and saw that a lot of adapters had not been removed from my RNA reads. I realised that I had used to wrong adapter file for the trimming (it is not provided with trimmomatic). I found the adapters [here](https://github.com/vsbuffalo/scythe) because it was linked in the paper. Since there is no lab today I don't have priority for jobs, but I wrote and submitted a batch job for redoing the trimming with the correct adapter file.
