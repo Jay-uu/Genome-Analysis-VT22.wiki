@@ -9,6 +9,8 @@ problems during subsequent analyses?
 
 ## Trimmomatic
 - How many reads have been discarded after trimming?
+For D1RNA there was 1304686 read pairs and 288805 (22.14%) were dropped.
+For D3RNA there was 1213040 read pairs and 369290 (30.44%) were dropped.
 - How can this affect your future analyses and results?
 - How is the quality of your data after trimming?
 - What do the LEADING, TRAILING and SLIDINGWINDOW options do?
