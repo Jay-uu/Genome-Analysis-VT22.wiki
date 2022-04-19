@@ -35,3 +35,9 @@ I evaluated yesterdays trimming of the RNA using fastqc, this time with batch sc
 
 ### 2022-04-18
 I realised that I don't have to assemble from the RNA data that I trimmed, only from the DNA data that was provided by the TAs. I tried assembling with my own settings for kmer lengths etc. and that finished in a few hours. Megahit also had a preset for metagenomic data so I tried running that as well, but it got cancelled because it took too long. I think this means I should use my own settings. I choose k-mer length based on what they had used in the original study, which is pretty long k-mers. I think this makes sense because I'm not looking for individual variation, but general patterns. Metagenomic data is already so complex so it's worth losing some variation for data that is more robust.
+
+### 2022-04-19
+I went through my RNA FASTQC graphs with Emil, who said that despite some of the plots being weird the overall data is good. Basically, the tile graph had some bad reads but the per base quality was really good.
+I also wrote scripts for running metaquast on my assemblies and submitted them to slurm.
+I started reading up on metabat as well.
+An interesting problem was that the instructions for QUAST said to write "python metaquast.py etc etc" but because I'm using uppmax the available metaquast script had been edited and if I specified python before it didn't work. In other words I can just run it with "metaquast.py" after loading the quast module.
