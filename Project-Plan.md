@@ -97,8 +97,8 @@ Data: if only run on a specific datafile – make clear which one for example D1
 - [x] Link Uppmax to github repository
 - [x] Download and organize metadata
 - [x] Trim sequence reads
-- [] Quality check reads
-- [ ] Metagenomic assembly
+- [x] Quality check reads
+- [x] Metagenomic assembly
 - [ ] Evaluate assembly
 - [ ] Binning
 - [ ] Quality
