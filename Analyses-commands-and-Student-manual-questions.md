@@ -1,16 +1,16 @@
 # Manual Questions
 ## FastQC
 - What is the structure of a FASTQ file?
-FASTQ files store information about a sequence and the sequence in text. \
-@Sequence identifier line \
-Sequence line \
-+Quality score identifier line \
-Quality score line \
-Example: \
-@SRR4342129.1/1 MADRID:252:C5PKHACXX:6:1101:2163:2230 length=101 \
-TCTGTTTTGAGTTTTTTATTCCTCGATGCCGTGTAGTTTCGCTTTTTACCACCCTTGTACTCACATGTGCATTCCGAGCATTCCAAGTGAATTGTCTCTCT \
-+SRR4342129.1/1 MADRID:252:C5PKHACXX:6:1101:2163:2230 length=101 \
-BCCFDFFFHHHHHJJJJJJJIJJJJJJJJJJDHHIIJJJJJJJJJJJJJICGIIIJIHGHHHHHFFFFFFEEEEEEDDDDDDDEEDDCDDEFEDDEDDDDD \
+FASTQ files store information about a sequence and the sequence in text. <br />
+@Sequence identifier line <br />
+Sequence line <br />
++Quality score identifier line <br />
+Quality score line <br />
+Example: <br />
+@SRR4342129.1/1 MADRID:252:C5PKHACXX:6:1101:2163:2230 length=101 <br />
+TCTGTTTTGAGTTTTTTATTCCTCGATGCCGTGTAGTTTCGCTTTTTACCACCCTTGTACTCACATGTGCATTCCGAGCATTCCAAGTGAATTGTCTCTCT <br />
++SRR4342129.1/1 MADRID:252:C5PKHACXX:6:1101:2163:2230 length=101 <br />
+BCCFDFFFHHHHHJJJJJJJIJJJJJJJJJJDHHIIJJJJJJJJJJJJJICGIIIJIHGHHHHHFFFFFFEEEEEEDDDDDDDEEDDCDDEFEDDEDDDDD <br />
 
 - How is the quality of the data stored in the FASTQ files? How are paired reads
 identified?
