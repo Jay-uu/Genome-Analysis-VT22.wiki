@@ -90,7 +90,7 @@ megahit --kmin-1pass --k-min 65  --k-max 105 --k-step 10 -1 D1DNA_trimmed_1.fast
 ```
 megahit --kmin-1pass --k-min 65  --k-max 105 --k-step 10 -1 D3DNA_trimmed_1.fastq -2 D3DNA_trimmed_2.fastq -o $HOME/genome_analysis_project/Genome-Analysis-VT22/data/assembly/D3DNA_assembly/megahit_04-18
 ```
-## Quast v?? with python3.7 for assembly evaluation
+## QUAST v5.0.2 (MetaQUAST mode) with python3.7 for assembly evaluation
 ```
 #To aquire reference genomes
 metaquast.py --test-no-ref
