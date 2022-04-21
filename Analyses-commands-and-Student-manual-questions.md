@@ -93,7 +93,9 @@ megahit --kmin-1pass --k-min 65  --k-max 105 --k-step 10 -1 D3DNA_trimmed_1.fast
 ## QUAST v5.0.2 (MetaQUAST mode) with python3.7 for assembly evaluation
 ```
 #To aquire reference genomes
-metaquast.py --test-no-ref
-#Evalutation of my assembly
 metaquast.py $HOME/genome_analysis_project/Genome-Analysis-VT22/data/assembly/D1DNA_assembly/megahit_04-18/final.contigs.fa -o $HOME/genome_analysis_project/Genome-Analysis-VT22/analyses/02_genome_assembly/quast_eval_D1DNA
+```
+## MetaBat v2.12.1 for binning assembly
+```
+metabat2 -i /home/jay/genome_analysis_project/Genome-Analysis-VT22/data/assembly/D1DNA_assembly/megahit_04-18/final.contigs.fa <bam-files> -o /home/jay/genome_analysis_project/Genome-Analysis-VT22/analyses/03_binning/D1DNA_bin.fasta.gz -v
 ```
