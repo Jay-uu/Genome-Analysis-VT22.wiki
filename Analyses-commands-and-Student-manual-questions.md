@@ -95,6 +95,12 @@ megahit --kmin-1pass --k-min 65  --k-max 105 --k-step 10 -1 D3DNA_trimmed_1.fast
 #To aquire reference genomes
 metaquast.py $HOME/genome_analysis_project/Genome-Analysis-VT22/data/assembly/D1DNA_assembly/megahit_04-18/final.contigs.fa -o $HOME/genome_analysis_project/Genome-Analysis-VT22/analyses/02_genome_assembly/quast_eval_D1DNA
 ```
+## BWA for DNA mapping
+```
+#constructing index
+bwa index $HOME/genome_analysis_project/Genome-Analysis-VT22/data/assembly/D1DNA_assembly/megahit_04-18/final.contigs.fa
+#Mapping
+```
 ## MetaBat v2.12.1 for binning assembly
 ```
 metabat2 -i /home/jay/genome_analysis_project/Genome-Analysis-VT22/data/assembly/D1DNA_assembly/megahit_04-18/final.contigs.fa <bam-files> -o /home/jay/genome_analysis_project/Genome-Analysis-VT22/analyses/03_binning/D1DNA_bin.fasta.gz -v
