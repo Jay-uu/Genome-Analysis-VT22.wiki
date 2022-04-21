@@ -41,3 +41,6 @@ I went through my RNA FASTQC graphs with Emil, who said that despite some of the
 I also wrote scripts for running metaquast on my assemblies and submitted them to slurm.
 I started reading up on metabat as well.
 An interesting problem was that the instructions for QUAST said to write "python metaquast.py etc etc" but because I'm using uppmax the available metaquast script had been edited and if I specified python before it didn't work. In other words I can just run it with "metaquast.py" after loading the quast module.
+
+### 2022-04-21
+I had some files clogging up my storage that I had to remove. After that I rerun the metaquast analysis (because it had been interrupted), indexed my assemblies, started mapping my DNA reads to my assemblies and started writing on the binning script. All of this took a lot of time and I'm a little behind schedule.
