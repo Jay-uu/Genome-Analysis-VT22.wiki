@@ -27,7 +27,7 @@ Time span: 29/3-17/5
 ## When to be done with each step:
 - [x] 30/3 Link Uppmax to github repository
 - [x] 19/4 Trimming, Read quality, Metagenomic Assembly
-- [ ] 21/4 Assembly evaluation, Binning
+- [ ] 21/4 Assembly evaluation, (New) Read-mapping, Binning
 - [ ] 27/4 Bin quality assesment + annotation
 - [ ] 28/4 RNA mapping
 - [ ] 11/5 Phylogenetic placement
