@@ -44,3 +44,6 @@ An interesting problem was that the instructions for QUAST said to write "python
 
 ### 2022-04-21
 I had some files clogging up my storage that I had to remove. After that I rerun the metaquast analysis (because it had been interrupted), indexed my assemblies, started mapping my DNA reads to my assemblies and started writing on the binning script. All of this took a lot of time and I'm a little behind schedule.
+
+### 2022-04-27
+To prepare a little for the lab in the afternoon I started the morning with trying out my binning script. I discovered some issues that I think I managed to fix, but also I need to sort the bam files I got from the mapping. That will be my first task at the lab today.
