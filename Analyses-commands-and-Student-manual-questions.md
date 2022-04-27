@@ -108,3 +108,7 @@ samtools sort D1DNA_map.bam -o D1DNA_map_sorted.bam
 ```
 runMetaBat.sh <path_to_file-directory>/final.contigs.fa <path_to_file-directory>/D1DNA_map_sorted.bam
 ```
+## CheckM v1.1.3 for evaluating bins
+```
+checkm lineage_wf -t 2 -x fa $GAVT22/analyses/03_binning/D1DNA_bins/final.contigs.fa.metabat-bins/ $GAVT22/analyses/03_binning/D1DNA_bins/bins_eval
+```
