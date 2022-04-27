@@ -101,7 +101,8 @@ metaquast.py $HOME/genome_analysis_project/Genome-Analysis-VT22/data/assembly/D1
 bwa index $HOME/genome_analysis_project/Genome-Analysis-VT22/data/assembly/D1DNA_assembly/megahit_04-18/final.contigs.fa
 #Mapping
 bwa mem -t 2 $DATA/assembly/D1DNA_assembly/megahit_04-18/final.contigs.fa $DATA/trimmed_data/DNA_trimmed/SRR4342129_1.paired.trimmed.fastq.gz  $DATA/trimmed_data/DNA_trimmed/SRR4342129_2.paired.trimmed.fastq.gz | samtools view -@ 2 -b - > $DATA/assembly/D1DNA_assembly/read_map/D1DNA_map.bam
-
+#Sorting by reference coordinates (done in interactive session in the folder with the bam file)
+samtools sort D1DNA_map.bam -o D1DNA_map_sorted.bam
 ```
 ## MetaBat v2.12.1 for binning assembly
 ```
