@@ -32,6 +32,7 @@ Leading removes bases with a quality lower than specified at the beginning of re
 you get any)?
 - What intermediate steps generate informative output about the assembly?
 - How many contigs do you expect? How many do you obtain?
+  For the D1DNA assembly I got 89614 contigs, and for D3DNA 88130 contigs, according to metaQuast. 
 - What is the difference between a ‘contig’ and a ‘unitig’?
 - What is the difference between a ‘contig’ and a ‘scaffold’?
 - What are the k-mers? What k-mer(s) should you use? What are the problems and
@@ -46,11 +47,33 @@ quality of your assembly? Which measure is the best to summarize the quality of
 the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
 - How does your assembly compare with the reference assembly? What can have
 caused the differences?
+My D1 assembly had 55.854% of bases map back to the reference genome Synechococcus_sp._RCC307.
+My D3 assembly had less than 0.1% of bases map back to a multitude of reference genomes.
+Since the samples are from sites that haven't been studied much the low similarities aren't very surprising. I am actually surprised that so much of the contigs from the D1 site mapped back to a single genome. But, the D1 site is the "control" where there is a higher level of oxygen, meaning that other organisms are able to thrive and probably these have been studied more, So maybe it isn't so strange actually.
 - Why do you think your assembly is better/worse than the public one?
+I'm not sure it is really comparable, because they're so different. If I wanted to construct a full genome for a single organism of course my assemblies are worse, but since it's metagenomic data it's better for my purpose of studying novel genomes!
 - When running metaQuast for a metagenome, it may happen that very few contigs
-map back to the reference genomes.
-- Is this expected?
+map back to the reference genomes. Is this expected?
+Yes.
 - Does that mean your assembly is bad? Why?
+No. Since it is metagenomic data, there's probably a lot of organisms that haven't been sequenced before/don't have any reference genomes.
+
+##Samtools
+- What is the structure of a SAM file, and how does it relate to a BAM file?
+- What is the structure of vcf and bcf files?
+- How many SNPs and INDELs do you get?
+- How is the quality of those variants?
+- What is the difference between the variant quality, the mapping quality and the
+fastq quality?
+- How are these variantes distributed along the genome?
+##
+- How does CheckM estimate completeness of your genomes? And the
+contamination values? Do you think this reflects the actual completeness and
+contamination of your genomes?
+- What is the difference between the estimates of “contamination” and
+“heterogeneity”?
+- How precise are the taxonomic ID’s you initially got?
+- Is it useful to have a rough ID of your assembled genome? Why?
 
 
 # Commands
