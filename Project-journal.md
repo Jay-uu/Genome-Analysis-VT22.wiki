@@ -47,3 +47,4 @@ I had some files clogging up my storage that I had to remove. After that I rerun
 
 ### 2022-04-27
 To prepare a little for the lab in the afternoon I started the morning with trying out my binning script. I discovered some issues that I think I managed to fix, but also I need to sort the bam files I got from the mapping. That will be my first task at the lab today.
+Today I sorted the bam files (from mapping DNA reads to assembly), I also had to solve a storage space issue, I binned both assemblies which created 16 (D1) and 31 (D3) bins. I also read up on how to use checkM, wrote scripts and submitted them to slurm. Then I spent some time trying to answer a few of the manual questions and looking at some earlier results.
