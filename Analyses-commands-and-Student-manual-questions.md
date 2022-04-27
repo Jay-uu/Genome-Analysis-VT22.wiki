@@ -106,5 +106,5 @@ samtools sort D1DNA_map.bam -o D1DNA_map_sorted.bam
 ```
 ## MetaBat v2.12.1 for binning assembly
 ```
-#to be added
+runMetaBat.sh <path_to_file-directory>/final.contigs.fa <path_to_file-directory>/D1DNA_map_sorted.bam
 ```
