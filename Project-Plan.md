@@ -51,7 +51,7 @@ Genome-Analysis-VT22
    - 01_preprocessing
    - 02_genome_assembly
    - 03_binning
-   - 04_functional_annotation
+   - 04_annotation
    - 05_RNA_mapping
    - 06_phylogenetic_analysis
    - 07_ORFs
