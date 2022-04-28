@@ -58,7 +58,7 @@ Yes.
 - Does that mean your assembly is bad? Why?
 No. Since it is metagenomic data, there's probably a lot of organisms that haven't been sequenced before/don't have any reference genomes.
 
-##Samtools
+## Samtools
 - What is the structure of a SAM file, and how does it relate to a BAM file?
 - What is the structure of vcf and bcf files?
 - How many SNPs and INDELs do you get?
@@ -66,7 +66,8 @@ No. Since it is metagenomic data, there's probably a lot of organisms that haven
 - What is the difference between the variant quality, the mapping quality and the
 fastq quality?
 - How are these variantes distributed along the genome?
-##
+
+## CheckM
 - How does CheckM estimate completeness of your genomes? And the
 contamination values? Do you think this reflects the actual completeness and
 contamination of your genomes?
@@ -75,6 +76,17 @@ contamination of your genomes?
 - How precise are the taxonomic ID’s you initially got?
 - Is it useful to have a rough ID of your assembled genome? Why?
 
+## PROKKA
+- What types of features are detected by the software? Which ones are more reliable
+a priori?
+- How many features of each kind are detected in your contigs? Do you detect the
+same number of features as the authors? How do they differ?
+- Why is it more difficult to do the functional annotation in eukaryotic genomes?
+- How many genes are annotated as ‘hypothetical protein’? Why is that so? How
+would you tackle that problem?
+- How can you evaluate the quality of the obtained functional annotation?
+- How comparable are the results obtained from two different structural annotation
+softwares?
 
 # Commands
 ## FastQC v0.11.9 on raw RNA data
@@ -141,9 +153,9 @@ checkm qa lineage.ms .
 ### with BioPerl v1.007001
 ```
 #for bacteria
-prokka –outdir $GAVT22/analyses/04_annotation/D3 –prefix bin_{$i}_genome $D3BINS/bin.{$i}.fa
+prokka –outdir $GAVT22/analyses/04_annotation/D3/ –prefix bin_{$i}_genome $D3BINS/bin.{$i}.fa
 ```
 ```
 #for archea
-prokka --kingdom Archaea –outdir $GAVT22/analyses/04_annotation/D3 –prefix bin_{$c}_genome_arch $D3BINS/bin.{$c}.fa
+prokka --kingdom Archaea –outdir $GAVT22/analyses/04_annotation/D3/ –prefix bin_{$c}_genome_arch $D3BINS/bin.{$c}.fa
 ```
