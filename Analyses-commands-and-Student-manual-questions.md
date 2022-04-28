@@ -137,3 +137,12 @@ checkm lineage_wf -t 2 -x fa --reduced_tree $GAVT22/analyses/03_binning/D1DNA_bi
 # Show a plot with completeness and contamination stats
 checkm qa lineage.ms . 
 ```
+## PROKKA v1.14.6 for annotating bins
+```
+#for bacteria
+prokka –outdir $GAVT22/analyses/04_annotation/D3 –prefix bin_{$i}_genome $D3BINS/bin.{$i}.fa
+```
+```
+#for archea
+prokka --kingdom Archaea –outdir $GAVT22/analyses/04_annotation/D3 –prefix bin_{$c}_genome_arch $D3BINS/bin.{$c}.fa
+```
