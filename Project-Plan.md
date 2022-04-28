@@ -51,12 +51,11 @@ Genome-Analysis-VT22
    - 01_preprocessing
    - 02_genome_assembly
    - 03_binning
-   - 04_structural_annotation
-   - 05_functional_annotation
-   - 06_RNA_mapping
-   - 07_phylogenetic_analysis
-   - 08_ORFs
-   - 09_read_count
+   - 04_functional_annotation
+   - 05_RNA_mapping
+   - 06_phylogenetic_analysis
+   - 07_ORFs
+   - 08_read_count
 
 ## Script-naming scheme - TBD
 ### For data:
