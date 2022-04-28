@@ -133,5 +133,7 @@ runMetaBat.sh <path_to_file-directory>/final.contigs.fa <path_to_file-directory>
 ```
 ## CheckM v1.1.3 for evaluating bins
 ```
-checkm lineage_wf -t 2 -x fa $GAVT22/analyses/03_binning/D1DNA_bins/final.contigs.fa.metabat-bins/ $GAVT22/analyses/03_binning/D1DNA_bins/bins_eval
+checkm lineage_wf -t 2 -x fa --reduced_tree $GAVT22/analyses/03_binning/D1DNA_bins/final.contigs.fa.metabat-bins/ $GAVT22/analyses/03_binning/D1DNA_bins/bins_eval
+# Show a plot with completeness and contamination stats
+checkm qa lineage.ms . 
 ```
