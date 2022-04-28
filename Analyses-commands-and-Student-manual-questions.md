@@ -153,9 +153,9 @@ checkm qa lineage.ms .
 ### with BioPerl v1.007001
 ```
 #for bacteria
-prokka –outdir $GAVT22/analyses/04_annotation/D3/ –prefix bin_{$i}_genome $D3BINS/bin.{$i}.fa
+prokka –outdir $GAVT22/analyses/04_annotation/<a_new_directory> –prefix bin_${i}_genome $D3BINS/bin.${i}.fa
 ```
 ```
 #for archea
-prokka --kingdom Archaea –outdir $GAVT22/analyses/04_annotation/D3/ –prefix bin_{$c}_genome_arch $D3BINS/bin.{$c}.fa
+prokka --kingdom Archaea –outdir $GAVT22/analyses/04_annotation/<a_new_directory> –prefix bin_${c}_genome_arch $D3BINS/bin.${c}.fa
 ```
