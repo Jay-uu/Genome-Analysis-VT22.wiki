@@ -138,6 +138,7 @@ checkm lineage_wf -t 2 -x fa --reduced_tree $GAVT22/analyses/03_binning/D1DNA_bi
 checkm qa lineage.ms . 
 ```
 ## PROKKA v1.14.6 for annotating bins
+### with BioPerl v1.007001
 ```
 #for bacteria
 prokka –outdir $GAVT22/analyses/04_annotation/D3 –prefix bin_{$i}_genome $D3BINS/bin.{$i}.fa
