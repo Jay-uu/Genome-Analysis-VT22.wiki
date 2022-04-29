@@ -28,7 +28,7 @@ Time span: 29/3-17/5
 - [x] 30/3 Link Uppmax to github repository
 - [x] 19/4 Trimming, Read quality, Metagenomic Assembly
 - [x] 21/4 Assembly evaluation, (New) Read-mapping, Binning
-- [ ] 27/4 Bin quality assesment + annotation
+- [x] 27/4 Bin quality assesment + annotation
 - [ ] 28/4 RNA mapping
 - [ ] 11/5 Phylogenetic placement
 - [ ] 13/5 Compulsory lab checkpoint - Finish remaining analyses
