@@ -17,7 +17,7 @@
 | Binning | Metabat | 30 min |
 | Quality check of bins | checkM | 2 h |
 | Annotate bins | Prokka and EggNOGmapper | 1 + 11 h |
-| Map RNA to contigs | BWA/SAMtools | 4-6 h |
+| Map RNA to bins | BWA/SAMtools | 4-6 h |
 | Phylogenetic Placement | Phylophlan | 6 h |
 | Cut out open reading frames | HTSeq | N/A |
 | Read count | HTSeq | N/A |
@@ -100,8 +100,8 @@ Data: if only run on a specific datafile – make clear which one for example D1
 - [x] Metagenomic assembly
 - [x] Evaluate assembly
 - [x] Binning
-- [ ] Quality
-- [ ] Annotate bins
+- [x] Quality
+- [x] Annotate bins
 - [ ] Map RNA to contigs
 - [ ] Phylogenetic placement
 - [ ] Cut out open reading frames
