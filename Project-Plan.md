@@ -30,7 +30,7 @@ Time span: 29/3-17/5
 - [x] 21/4 Assembly evaluation, (New) Read-mapping, Binning
 - [x] 27/4 Bin quality assesment + annotation
 - [x] 28/4 RNA mapping
-- [ ] 11/5 Phylogenetic placement
+- [x] 11/5 Phylogenetic placement
 - [ ] 13/5 Compulsory lab checkpoint - Finish remaining analyses
 - [ ] 13/5-17/5 Work on oral presentation and possibly conduct one or two extra analyses if time?
 - [ ] 18/5 Final deadline for project - All documentation, code and conclusions/discussion needs to be uploaded to Github
@@ -103,6 +103,6 @@ Data: if only run on a specific datafile – make clear which one for example D1
 - [x] Quality
 - [x] Annotate bins
 - [x] Map RNA to contigs
-- [ ] Phylogenetic placement
+- [x] Phylogenetic placement
 - [ ] Cut out open reading frames
 - [ ] Find genes of interest (Read count)
