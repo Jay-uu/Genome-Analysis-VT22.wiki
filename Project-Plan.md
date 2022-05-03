@@ -29,7 +29,7 @@ Time span: 29/3-17/5
 - [x] 19/4 Trimming, Read quality, Metagenomic Assembly
 - [x] 21/4 Assembly evaluation, (New) Read-mapping, Binning
 - [x] 27/4 Bin quality assesment + annotation
-- [ ] 28/4 RNA mapping
+- [x] 28/4 RNA mapping
 - [ ] 11/5 Phylogenetic placement
 - [ ] 13/5 Compulsory lab checkpoint - Finish remaining analyses
 - [ ] 13/5-17/5 Work on oral presentation and possibly conduct one or two extra analyses if time?
@@ -102,7 +102,7 @@ Data: if only run on a specific datafile – make clear which one for example D1
 - [x] Binning
 - [x] Quality
 - [x] Annotate bins
-- [ ] Map RNA to contigs
+- [x] Map RNA to contigs
 - [ ] Phylogenetic placement
 - [ ] Cut out open reading frames
 - [ ] Find genes of interest (Read count)
