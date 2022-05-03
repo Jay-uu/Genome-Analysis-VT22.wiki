@@ -58,3 +58,4 @@ I was almost out of space on uppmax again. It is my assemblies that take up the 
 ### 2022-05-03
 I wrote a script for running bwa and samtools on my bins to map my RNA reads to each bin, then ran it.
 Started reading up on phylophlan. Special instructions were posted by Emil on slack.
+After some struggles, I think I managed to get the phylophlan script running. It will take some time so I wont have time to evaluate the results until next time.
