@@ -159,3 +159,13 @@ prokka –outdir $GAVT22/analyses/04_annotation/<a_new_directory> –prefix bin_
 #for archea
 prokka --kingdom Archaea –outdir $GAVT22/analyses/04_annotation/<a_new_directory> –prefix bin_${c}_genome_arch $D3BINS/bin.${c}.fa
 ```
+## BWA and samtools for RNA mapping to bins
+```
+cd $D1BINS
+for infile in *.fa
+do
+ bwa index $infile
+ bwa mem -t 2 $infile $RNA/D1RNA_trimmed_1P.fq.gz $RNA/D1RNA_trimmed_2P.fq.gz | samtools view -@ 2 -b - > $SNIC_TMP/${infile}_RNA_map.bam
+ samtools sort $SNIC_TMP/${infile}_RNA_map.bam -o $OUT/D1_maps/${infile}_RNA_map_sorted.bam
+done
+```
