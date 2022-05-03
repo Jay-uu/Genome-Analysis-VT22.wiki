@@ -56,4 +56,5 @@ I had to redo the checkM scripts, because something was wrong. I got it to work 
 I was almost out of space on uppmax again. It is my assemblies that take up the most space, despite being in .bam format. I tried compressing them but it didn't seem to do much. I decided to store my assemblies locally for now.
 
 ### 2022-05-03
-I wrote a script for running bwa and samtools on my bins to map my RNA reads to each bin. If it works this will probably take some time.
+I wrote a script for running bwa and samtools on my bins to map my RNA reads to each bin, then ran it.
+Started reading up on phylophlan. Special instructions were posted by Emil on slack.
