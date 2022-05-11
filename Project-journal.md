@@ -59,3 +59,8 @@ I was almost out of space on uppmax again. It is my assemblies that take up the 
 I wrote a script for running bwa and samtools on my bins to map my RNA reads to each bin, then ran it.
 Started reading up on phylophlan. Special instructions were posted by Emil on slack.
 After some struggles, I think I managed to get the phylophlan script running. It will take some time so I wont have time to evaluate the results until next time. Next time: figure out how to analyse the output from phylophlan!
+
+### 2022-05-11
+I looked at the tree-files from phylophlan using [icytree](https://icytree.org/) and it looked pretty nice! I'm not sure what the differences between the nwk file and xml file are, so I will have to ask that on the next lab.
+I also started writing a script for running HTseq to do a read count, but apparently the gff files from prokka has the genome sequence at the end of the file which doesn't work with HTseq. I could just edit the files manually, but I'll see if I can figure out a smarter way to do it first.
+I also encountered an error with pushing to github, because I had accidentally commited some files that are too big which meant that the push never finished (and a warning from uppmax support, oops). After some searching on how to get rid of commits I found a really nice guide [here](https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/How-a-git-reset-and-push-to-remote-works-on-previous-local-commits) and managed to fix the issue.
