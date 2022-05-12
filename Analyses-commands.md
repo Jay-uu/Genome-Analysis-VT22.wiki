@@ -1,21 +1,3 @@
-## Samtools
-- What is the structure of a SAM file, and how does it relate to a BAM file?
-- What is the structure of vcf and bcf files?
-- How many SNPs and INDELs do you get?
-- How is the quality of those variants?
-- What is the difference between the variant quality, the mapping quality and the
-fastq quality?
-- How are these variantes distributed along the genome?
-
-## CheckM
-- How does CheckM estimate completeness of your genomes? And the
-contamination values? Do you think this reflects the actual completeness and
-contamination of your genomes?
-- What is the difference between the estimates of “contamination” and
-“heterogeneity”?
-- How precise are the taxonomic ID’s you initially got?
-- Is it useful to have a rough ID of your assembled genome? Why?
-
 ## PROKKA
 - What types of features are detected by the software? Which ones are more reliable
 a priori?
