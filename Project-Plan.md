@@ -16,11 +16,10 @@
 | Evaluate assemblies | metaQUAST or checkM | 45-2 h |
 | Binning | Metabat | 30 min |
 | Quality check of bins | checkM | 2 h |
-| Annotate bins | Prokka and EggNOGmapper | 1 + 11 h |
+| Annotate bins | Prokka ~~and EggNOGmapper~~ | 1 ~~+ 11 h~~ |
 | Map RNA to bins | BWA/SAMtools | 4-6 h |
 | Phylogenetic Placement | Phylophlan | 6 h |
-| Cut out open reading frames | HTSeq | N/A |
-| Read count | HTSeq | N/A |
+| Cut out open reading frames & Read count | HTSeq | N/A |
 
 # Checkpoints
 Time span: 29/3-17/5
