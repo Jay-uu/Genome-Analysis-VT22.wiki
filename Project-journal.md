@@ -68,3 +68,7 @@ New problem! Either I deleted both my annotation and RNA mapping folders while t
 
 ### 2022-05-12
 So I made a catastrophic mistake today and accidentally deleted all my D3 bins. It wasnt until after I made new ones that I saw that I had them saved on github. In other words today I have: Uploaded my D3 assembly do uppmax, ran metabat, ran checkm. ran prokka, ran phylophlan again, visualised the tree in icytree. I also started changing the wiki so that each analysis had its own page and will need to clean up my notes I've taken to be on the wiki for each analysis.
+
+### 2022-05-13
+Today I have run HT-seq to count the RNA reads to the bins. I also realised that I need to re-run phylophlan because of some mistakes so I can properly evaluate the results.
+I've extensively worked on the wiki as well.
