@@ -91,3 +91,10 @@ do
  samtools sort $SNIC_TMP/${infile}_RNA_map.bam -o $OUT/D1_maps/${infile}_RNA_map_sorted.bam
 done
 ```
+## HTseq
+```
+#convert gff to gtf
+grep -v "#" $annotated_bins/D1_${i}/*.gff | grep "ID=" | cut -f1 -d ';' | sed 's/ID=//g' | cut -f1,4,5,7,9 |  awk -v OFS='\t' '{print $1,"PROKKA","CDS",$2,$3,".",$4,".","gene_id " $5}' > $annotated_bins/D1_${i}/bin.${i}.gtf
+
+python -m HTSeq.scripts.count -f bam -r pos $mapped_RNA/D1_maps/bin.${i}.*.bam $annotated_bins/D1_${i}/*.gtf > bin_${i}.count
+```
