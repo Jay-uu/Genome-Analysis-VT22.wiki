@@ -72,3 +72,7 @@ So I made a catastrophic mistake today and accidentally deleted all my D3 bins. 
 ### 2022-05-13
 Today I have run HT-seq to count the RNA reads to the bins. I also realised that I need to re-run phylophlan because of some mistakes so I can properly evaluate the results.
 I've extensively worked on the wiki as well.
+
+### 2022-05-14
+I downloaded figtree and visualied my tree. I couldn't tell much from it because too much was going on so I decied to look at the text-files with confidence levels instead. I want to note that in my script I had allowed for phylophlan to run up to 6 hours, and the run finished after 05:59:53 (meaning it could have been cancelled and my results lost if it took just 7 seconds more). Phew!
+I spent a lot of time working on the wiki.
