@@ -76,3 +76,6 @@ I've extensively worked on the wiki as well.
 ### 2022-05-14
 I downloaded figtree and visualied my tree. I couldn't tell much from it because too much was going on so I decied to look at the text-files with confidence levels instead. I want to note that in my script I had allowed for phylophlan to run up to 6 hours, and the run finished after 05:59:53 (meaning it could have been cancelled and my results lost if it took just 7 seconds more). Phew!
 I spent a lot of time working on the wiki.
+
+### 2022-05-15
+I worked on the wikit. I also downloaded the HTseq results and sorted the files according to the highest read counts. I feel like there should be a way to automate the provess of sorting the files as well as connecting the gene ID with the annotation but I'm not sure how to do that. I'm also not sure how to present the results of this step and will have to ask tomorrow.
