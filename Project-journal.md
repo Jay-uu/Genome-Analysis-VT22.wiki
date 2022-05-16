@@ -79,3 +79,6 @@ I spent a lot of time working on the wiki.
 
 ### 2022-05-15
 I worked on the wikit. I also downloaded the HTseq results and sorted the files according to the highest read counts. I feel like there should be a way to automate the provess of sorting the files as well as connecting the gene ID with the annotation but I'm not sure how to do that. I'm also not sure how to present the results of this step and will have to ask tomorrow.
+
+### 2022-05-16
+My brain is goo. I've been working on the wiki. I've also started working on a script for matching the read counts with the products of the genes to get more of an idea of what genes are highly expressed. I started working on plotting the read counts in R. I wanted to do it in python but ran into some errors were my preferred environment didn't have the packages I wanted and it's apparently very difficult to get them. But maybe I should look at another environment instead?
