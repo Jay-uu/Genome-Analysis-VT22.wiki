@@ -82,3 +82,6 @@ I worked on the wikit. I also downloaded the HTseq results and sorted the files 
 
 ### 2022-05-16
 My brain is goo. I've been working on the wiki. I've also started working on a script for matching the read counts with the products of the genes to get more of an idea of what genes are highly expressed. I started working on plotting the read counts in R. I wanted to do it in python but ran into some errors were my preferred environment didn't have the packages I wanted and it's apparently very difficult to get them. But maybe I should look at another environment instead?
+
+# 2022-05-17
+I've been working on the wiki, manual questions. Finished the plots in R. Had to rerun the metaquast eval for D1 because I noticed a mistake in my script. Had to figure out a way to count the number of times say, "hypotehtical protein" appears in all bin annotations so I could summarise it. Worked on a way to count how many reads were not mapped. I just want to note, that maybe it doesn't look like these things take so much time, but I worked on this for two full days during the weekend and both yesterday and today I have been working morning to night. If some future student finds this: please don't follow my example - set reasonable expectations!
