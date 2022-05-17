@@ -37,7 +37,6 @@ megahit --kmin-1pass --k-min 65  --k-max 105 --k-step 10 -1 D3DNA_trimmed_1.fast
 ```
 ## QUAST v5.0.2 (MetaQUAST mode) with python3.7 for assembly evaluation
 ```
-#To aquire reference genomes
 metaquast.py $HOME/genome_analysis_project/Genome-Analysis-VT22/data/assembly/D1DNA_assembly/megahit_04-18/final.contigs.fa -o $HOME/genome_analysis_project/Genome-Analysis-VT22/analyses/02_genome_assembly/quast_eval_D1DNA
 ```
 ## BWA for DNA mapping
@@ -69,6 +68,10 @@ prokka –outdir $GAVT22/analyses/04_annotation/<a_new_directory> –prefix bin_
 #for archea
 prokka --kingdom Archaea –outdir $GAVT22/analyses/04_annotation/<a_new_directory> –prefix bin_${c}_genome_arch $D3BINS/bin.${c}.fa
 ```
+```
+#to count features
+grep -c "CDS" D*/*.tsv
+```
 ## BWA and samtools for RNA mapping to bins
 ```
 cd $D1BINS
@@ -85,4 +88,8 @@ done
 grep -v "#" $annotated_bins/D1_${i}/*.gff | grep "ID=" | cut -f1 -d ';' | sed 's/ID=//g' | cut -f1,4,5,7,9 |  awk -v OFS='\t' '{print $1,"PROKKA","CDS",$2,$3,".",$4,".","gene_id " $5}' > $annotated_bins/D1_${i}/bin.${i}.gtf
 
 python -m HTSeq.scripts.count -f bam -r pos -t CDS $mapped_RNA/D1_maps/bin.${i}.*.bam $annotated_bins/D1_${i}/*.gtf > bin_${i}.count
+```
+```
+#To count not aligned and no feature reads
+grep "__no" D*/*.count
 ```
