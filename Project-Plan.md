@@ -30,9 +30,9 @@ Time span: 29/3-17/5
 - [x] 27/4 Bin quality assesment + annotation
 - [x] 28/4 RNA mapping
 - [x] 11/5 Phylogenetic placement
-- [ ] 13/5 Compulsory lab checkpoint - Finish remaining analyses
-- [ ] 13/5-17/5 Work on oral presentation and possibly conduct one or two extra analyses if time?
-- [ ] 18/5 Final deadline for project - All documentation, code and conclusions/discussion needs to be uploaded to Github
+- [x] 13/5 Compulsory lab checkpoint - Finish remaining analyses
+- [x] 13/5-17/5 Work on oral presentation and possibly conduct one or two extra analyses if time?
+- [x] 18/5 Final deadline for project - All documentation, code and conclusions/discussion needs to be uploaded to Github
 
 ## Time-sinks
 The metagenomic assembly has a very long run time, and will take a full day. I should try to do this step as soon as possible.
@@ -103,5 +103,5 @@ Data: if only run on a specific datafile – make clear which one for example D1
 - [x] Annotate bins
 - [x] Map RNA to contigs
 - [x] Phylogenetic placement
-- [ ] Cut out open reading frames
-- [ ] Find genes of interest (Read count)
+- [x] Cut out open reading frames
+- [x] Find genes of interest (Read count)
